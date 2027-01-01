@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>PennyWise privacy policy</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="balloon.svg">
+</head>
+<body>
+  <header>
+    <a class="brand" href="./"><img src="balloon.svg" width="40" height="40" alt="">PennyWise</a>
+    <nav><a href="./">Overview</a><a href="privacy.html">Privacy policy</a></nav>
+  </header>
+  <main>
+    <h1>PennyWise privacy policy</h1>
+    <p>Effective January 1, 2027</p>
+    <p>PennyWise is a desktop application for reviewing personal expenses. You can use the local ledger without a Google account. This policy explains what the app does with your data when you use the desktop app and its optional Google Drive connection.</p>
+    <h2>Data on your device</h2>
+    <p>PennyWise keeps imported transactions, categories, preferences and connection settings in a local database. You can enable password protection for the database. Bank imports and optional bank website sign-ins run on your computer. Saved bank credentials use the operating system credential store. Local exports, source files, backups and cloud copies have their own access controls.</p>
+    <h2>What Google access does</h2>
+    <p>When you choose Google Drive, Google asks you to authorize PennyWise. The app requests the per-file drive.file scope. This allows it to create and manage files it creates or you explicitly make available to it. PennyWise uses the Google account email and account identifier returned by Drive to display and check the destination. It stores these details, the workspace ID, links, sync settings and publication status in your local database. A refresh token is stored in your operating system credential store. The application uses temporary access tokens to communicate with Google.</p>
+    <p>PennyWise creates a private workspace in your Drive. It reads file metadata, checks ownership and sharing, creates an assistant guide, working records and a log, and reads spreadsheet cells to verify publication. It writes the snapshot you preview to FINANCES. The default export includes monthly spending, categories, observed date ranges and counts. You can also include income, merchant descriptions, recurring services and individual transactions. Labels and descriptions can contain personal information. Review the preview before sharing. If you enable automatic refresh, changes to your ledger can update the snapshot when PennyWise is running and unlocked.</p>
+    <h2>Where data goes</h2>
+    <p>The app transfers selected information directly to Google over HTTPS. PennyWise does not operate a central server for your ledger. An optional release check contacts GitHub for software updates without sending ledger data. Network services receive ordinary connection information, such as your IP address.</p>
+    <p>You decide whether to give an assistant access to a workspace or upload a file to a chat. That service handles the information you share under its own policies and permissions. The PennyWise Drive connection does not grant access to your mailbox. The app does not sell Google user data, use it for advertising or train general-purpose AI models on it.</p>
+    <h2>Retention and removal</h2>
+    <p>Use Agent to pause automatic updates, change the selected data or disconnect. Disconnect removes the locally saved connection and refresh token. To revoke Google's authorization, visit <a href="https://myaccount.google.com/connections">Google Account connections</a>. Manage any assistant connection and scheduled tasks separately.</p>
+    <p>You control the files in your Drive. Delete the workspace and empty its trash to remove those copies, subject to Google's retention policies. Replacing a spreadsheet may leave earlier revisions. Remove local exports and backups separately. Resetting the ledger removes the active database and saved credentials. It leaves separately exported files and copies shared with third-party services in their respective locations.</p>
+    <h2>Contact</h2>
+    <p>For privacy and deletion questions, contact <a href="mailto:shalomber17@gmail.com">PennyWise support</a>. Include the version and a description of the issue. Omit financial statements, passwords, account numbers and verification codes.</p>
+  </main>
+  <footer>
+    <a href="mailto:shalomber17@gmail.com">Contact support</a>
+    <a href="privacy.html">Privacy policy</a>
+  </footer>
+</body>
+</html>

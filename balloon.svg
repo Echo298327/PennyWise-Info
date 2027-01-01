@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>PennyWise</title>
+  <defs>
+    <radialGradient id="red" cx=".32" cy=".22" r=".83">
+      <stop stop-color="#ff7770"/>
+      <stop offset=".32" stop-color="#ff383c"/>
+      <stop offset=".66" stop-color="#f20c29"/>
+      <stop offset=".92" stop-color="#b00024"/>
+      <stop offset="1" stop-color="#e20026"/>
+    </radialGradient>
+    <linearGradient id="knot" x2="1" y2=".3">
+      <stop stop-color="#a10021"/>
+      <stop offset=".48" stop-color="#ff4153"/>
+      <stop offset="1" stop-color="#c40029"/>
+    </linearGradient>
+    <linearGradient id="shine" x2=".3" y2="1">
+      <stop stop-color="#fff" stop-opacity=".94"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".22"/>
+    </linearGradient>
+    <linearGradient id="ivory" x2="0" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#fff2cb"/>
+    </linearGradient>
+    <path id="dollar" d="M129 39a8 8 0 0 1 8 8v7c13 1 23 6 31 12 11 9-2 26-13 18-7-5-16-9-27-9-11 0-17 4-17 10 0 7 8 10 23 13 24 5 40 13 40 32 0 18-14 31-37 34v8a8 8 0 0 1-16 0v-8c-15-1-28-7-38-16-11-10 3-27 14-17 9 7 20 12 33 12 13 0 20-5 20-11 0-7-8-10-24-13-23-5-39-12-39-32 0-17 13-30 34-33v-7a8 8 0 0 1 8-8Z"/>
+  </defs>
+  <path d="M119 207c-16 18 28 20 16 34-4 5-14 5-18 11" fill="none" stroke="#e31639" stroke-width="7" stroke-linecap="round"/>
+  <path d="M117 201l-13 16q-2 4 3 5l23 2q5 0 3-5l-8-17Z" fill="url(#knot)" stroke="#af0125" stroke-width="2"/>
+  <path d="M131 4C191 4 232 47 230 104c-2 49-55 103-110 105-41-1-94-59-94-109C26 46 72 4 131 4Z" fill="url(#red)" stroke="#cf0528" stroke-width="3"/>
+  <path d="M39 105C33 52 83 7 139 10c33 1 59 17 73 43C166-6 51 13 39 105Z" fill="#ffaba7" opacity=".58"/>
+  <path d="M52 84C47 69 70 34 94 31c12-1 11 9 2 14C76 55 68 65 61 82c-2 6-7 7-9 2Z" fill="url(#shine)"/>
+  <ellipse cx="111" cy="28" rx="7" ry="4.5" fill="#fff" opacity=".74" transform="rotate(-14 111 28)"/>
+  <path d="M218 94c7 48-56 112-104 106 47-7 87-45 104-106Z" fill="#ff6574" opacity=".49"/>
+  <g transform="rotate(7 129 109)">
+    <use href="#dollar" y="5" fill="#98001c" opacity=".55"/>
+    <use href="#dollar" fill="url(#ivory)"/>
+  </g>
+</svg>

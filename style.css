@@ -1,0 +1,29 @@
+* { box-sizing: border-box }
+body {
+  margin: 0;
+  background: #f6f9f7;
+  color: #142a2b;
+  font: 17px/1.65 system-ui, sans-serif;
+}
+a { color: #116c57; text-underline-offset: 4px }
+a:hover { color: #163630 }
+header, footer, main { width: min(92%, 880px); margin: auto }
+header, footer, .brand, nav { display: flex; align-items: center; gap: 18px }
+header, footer { justify-content: space-between; padding: 24px 0; flex-wrap: wrap }
+header { border-bottom: 1px solid #d2e1db }
+.brand { font-weight: 750; font-size: 22px; text-decoration: none; gap: 8px; color: #142a2b }
+nav, footer { font-size: 15px }
+main { padding: clamp(32px, 6vw, 72px) 0 }
+h1, h2 { line-height: 1.15; letter-spacing: -.035em; text-wrap: balance }
+h1 { max-width: 790px; margin: 0 0 24px; font-size: clamp(38px, 6vw, 65px) }
+h2 { font-size: 26px; margin: 40px 0 12px }
+p { max-width: 73ch; margin: 12px 0; color: #405954 }
+.intro { font-size: 21px; max-width: 58ch }
+section { border-left: 4px solid #16795f; padding: 4px 0 4px 26px; margin-top: 42px }
+section h2 { margin-top: 0 }
+footer { border-top: 1px solid #d2e1db; color: #405954 }
+@media (max-width: 500px) {
+  header, footer, main { width: 88% }
+  nav { gap: 10px }
+  header { gap: 8px }
+}
